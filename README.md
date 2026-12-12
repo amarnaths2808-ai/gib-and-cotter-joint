@@ -4,8 +4,8 @@
 **1. AIM:**
 To assemble the different components of a gib and cotter joint and study its construction and working.
 
-NAME: S.AMARNATH
-REG NO:212224250001
+**NAME: S.AMARNATH**
+**REG NO:212224250001**
 
 **2. APPARATUS REQUIRED:**
 1. Gib and cotter joint components
